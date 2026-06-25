@@ -29,8 +29,8 @@ Das Projekt SocialAI wird aus Mitteln der Nationalstiftung für Forschung, Techn
 - **Programm:** Laura Bassi 4.0, 3. Ausschreibung
 - **FFG-Förderungsvertragsnummer:** FO999929330
 - **Laufzeit:** 01.02.2026 – 31.01.2029
-- **Konsortialführung:** Universität Graz, Institut für Erziehungs- und Bildungswissenschaft
-- **Partner:** Digital Humanities Craft OG, Research Institute AG & Co KG, Jugend am Werk Steiermark GmbH, SOS-Kinderdorf
+- **Konsortialführung:** [Universität Graz](https://www.uni-graz.at), Institut für Erziehungs- und Bildungswissenschaft
+- **Partner:** [Digital Humanities Craft OG](https://dhcraft.org), [Research Institute AG & Co KG](https://researchinstitute.at), [Jugend am Werk Steiermark GmbH](https://jaw.or.at), [SOS-Kinderdorf](https://www.sos-kinderdorf.at)
 
 ## Lizenz und Haftung
 

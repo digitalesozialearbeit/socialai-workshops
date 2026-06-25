@@ -4,7 +4,7 @@
 > **Worum es heute geht:** Tag 2 überträgt das Prompten von Tag 1 auf konkrete Arbeitsfelder der Sozialen Arbeit und schaut auf die rechtliche Seite – was darf ich eigentlich in KI-Tools eingeben?
 
 > [!NOTE]
-> Begleitseite zum zweiten Workshop-Tag (30.06.2026, gemeinsam mit Research Institute AG & Co KG). Die ausführlichen Materialien und die gemeinsam erarbeiteten Ergebnisse werden hier nach dem Workshop ergänzt.
+> Begleitseite zum zweiten Workshop-Tag (30.06.2026, gemeinsam mit [Research Institute AG & Co KG](https://researchinstitute.at)). Die ausführlichen Materialien und die gemeinsam erarbeiteten Ergebnisse werden hier nach dem Workshop ergänzt.
 
 ## Anwendungsfelder generativer KI
 
