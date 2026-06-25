@@ -1,7 +1,7 @@
 # Innovationsworkshop – Tag 1 (29.06.2026): Generative KI
 
 > [!NOTE]
-> Nachlese zum ersten Innovationsworkshop des Projekts **SocialAI** am 29.06.2026 an der Universität Graz. Diese Seite erzählt die **Folieninhalte zum Nachlesen** – in Prosa, nicht als Folienabzug. Sie ist zum Querlesen gedacht: Fachbegriffe sind ins [Glossar](../glossar/README.md) verlinkt, dort stehen die sauberen Definitionen.
+> Nachlese zum ersten Innovationsworkshop des Projekts **SocialAI** am 29.06.2026 an der Universität Graz. Diese Seite erzählt die **Folieninhalte zum Nachlesen** – in Prosa, nicht als Folienabzug. Sie ist zum Querlesen gedacht: Fachbegriffe sind ins [Glossar](/glossar/README.md) verlinkt, dort stehen die sauberen Definitionen.
 >
 > **Status:** wird nach dem Workshop noch um die gemeinsamen Ergebnisse ergänzt.
 
@@ -36,7 +36,7 @@ Tag 1 dreht sich um **Technik und Methode**: Wie funktioniert generative KI, wie
 
 ### Das Grundprinzip: Next Token Prediction
 
-Ein [Large Language Model](../glossar/README.md#llm) (LLM) wie Claude, GPT oder Gemini tut im Kern etwas überraschend Einfaches: Es sagt das **wahrscheinlichste nächste Wort** voraus – genauer den nächsten [Token](../glossar/README.md#token). Diese [Next Token Prediction](../glossar/README.md#next-token-prediction) läuft Wort für Wort: Jedes erzeugte Token wird Teil des Kontexts für die nächste Vorhersage (das nennt man *autoregressiv*). Das Modell *versteht* nichts im menschlichen Sinn – es rekombiniert Muster, die es aus riesigen Textmengen gelernt hat. Dass aus diesem einfachen Mechanismus, massiv skaliert, die erstaunlichen Fähigkeiten entstehen, die wir beobachten, ist das eigentlich Bemerkenswerte.
+Ein [Large Language Model](/glossar/README.md#llm) (LLM) wie Claude, GPT oder Gemini tut im Kern etwas überraschend Einfaches: Es sagt das **wahrscheinlichste nächste Wort** voraus – genauer den nächsten [Token](/glossar/README.md#token). Diese [Next Token Prediction](/glossar/README.md#next-token-prediction) läuft Wort für Wort: Jedes erzeugte Token wird Teil des Kontexts für die nächste Vorhersage (das nennt man *autoregressiv*). Das Modell *versteht* nichts im menschlichen Sinn – es rekombiniert Muster, die es aus riesigen Textmengen gelernt hat. Dass aus diesem einfachen Mechanismus, massiv skaliert, die erstaunlichen Fähigkeiten entstehen, die wir beobachten, ist das eigentlich Bemerkenswerte.
 
 ### Tokens: die Bausteine
 
@@ -50,19 +50,19 @@ Als Faustregel: **100 Tokens ≈ 75 englische Wörter**. Tokens sind die Einheit
 
 ### Embeddings: Bedeutung als Position im Raum
 
-Damit ein Modell mit Bedeutung rechnen kann, werden Tokens in [Embeddings](../glossar/README.md#embedding) übersetzt – Zahlenvektoren in einem hochdimensionalen Raum. Ähnliche Bedeutungen liegen nah beieinander: „Hund" und „Katze" sind nah (beides Haustiere), „Stein" ist weit weg (lebloses Objekt), „kuscheln" rückt näher an die Tiere (eine Handlung, die mit Lebewesen assoziiert wird). Diese Positionen werden nicht von Hand gesetzt, sondern entstehen im Training. Berühmt ist das Beispiel, dass sich solche Beziehungen sogar rechnen lassen: `E(König) − E(Mann) + E(Frau) ≈ E(Königin)`.
+Damit ein Modell mit Bedeutung rechnen kann, werden Tokens in [Embeddings](/glossar/README.md#embedding) übersetzt – Zahlenvektoren in einem hochdimensionalen Raum. Ähnliche Bedeutungen liegen nah beieinander: „Hund" und „Katze" sind nah (beides Haustiere), „Stein" ist weit weg (lebloses Objekt), „kuscheln" rückt näher an die Tiere (eine Handlung, die mit Lebewesen assoziiert wird). Diese Positionen werden nicht von Hand gesetzt, sondern entstehen im Training. Berühmt ist das Beispiel, dass sich solche Beziehungen sogar rechnen lassen: `E(König) − E(Mann) + E(Frau) ≈ E(Königin)`.
 
 ### Wie ein Modell lernt: Pre-Training und Post-Training
 
 Das Training läuft in zwei Phasen:
 
-- **Pre-Training** – „Wissen ins Modell bringen": Das Modell liest Billionen Tokens aus dem Internet und lernt Muster: Grammatik, Fakten, Argumentationsformen. Das Ergebnis ist eine Art **verlustbehaftete Kompression** (ein „.zip") dieser Texte – probabilistisch, nicht exakt, und mit einem [Wissensstichtag](../glossar/README.md#knowledge-cutoff). Es ist extrem teuer (Rechenzentren in Milliardenhöhe).
-- **Post-Training** – „Verhalten formen": Hier wird das Modell zum hilfreichen Assistenten. Über Supervised Fine-Tuning, ein Reward-Modell und [RLHF](../glossar/README.md#rlhf) (Reinforcement Learning from Human Feedback) lernt es, *wie* es antworten soll, nicht *was* es weiß. „Post-Training fügt kein Wissen hinzu, es formt das Verhalten." Pointiert (Karpathy): Man spricht nicht mit einer magischen KI, sondern mit einer „statistischen Simulation einer bewertenden Person".
+- **Pre-Training** – „Wissen ins Modell bringen": Das Modell liest Billionen Tokens aus dem Internet und lernt Muster: Grammatik, Fakten, Argumentationsformen. Das Ergebnis ist eine Art **verlustbehaftete Kompression** (ein „.zip") dieser Texte – probabilistisch, nicht exakt, und mit einem [Wissensstichtag](/glossar/README.md#knowledge-cutoff). Es ist extrem teuer (Rechenzentren in Milliardenhöhe).
+- **Post-Training** – „Verhalten formen": Hier wird das Modell zum hilfreichen Assistenten. Über Supervised Fine-Tuning, ein Reward-Modell und [RLHF](/glossar/README.md#rlhf) (Reinforcement Learning from Human Feedback) lernt es, *wie* es antworten soll, nicht *was* es weiß. „Post-Training fügt kein Wissen hinzu, es formt das Verhalten." Pointiert (Karpathy): Man spricht nicht mit einer magischen KI, sondern mit einer „statistischen Simulation einer bewertenden Person".
 
 <details>
 <summary>Für Neugierige: Transformer, Attention und „Charakter"</summary>
 
-Die Architektur hinter modernen LLMs heißt [Transformer](../glossar/README.md#transformer) (2017, „Attention Is All You Need"). Der zentrale Mechanismus ist **Attention**: Das Modell lernt, welche Teile des Textes füreinander relevant sind – etwa worauf sich ein „es" in einem Satz bezieht. Anschauliche Einführungen: [3Blue1Brown: But what is a GPT?](https://youtu.be/wjZofJX0v4M) und der [Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/).
+Die Architektur hinter modernen LLMs heißt [Transformer](/glossar/README.md#transformer) (2017, „Attention Is All You Need"). Der zentrale Mechanismus ist **Attention**: Das Modell lernt, welche Teile des Textes füreinander relevant sind – etwa worauf sich ein „es" in einem Satz bezieht. Anschauliche Einführungen: [3Blue1Brown: But what is a GPT?](https://youtu.be/wjZofJX0v4M) und der [Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/).
 
 Im Post-Training wird auch so etwas wie ein **Charakter** geprägt – Anthropic beschreibt das in [Claude's Character](https://www.anthropic.com/research/claude-character). „Persönlichkeit" ist dabei mit Vorsicht zu lesen: Es ist geformtes Antwortverhalten, kein Bewusstsein.
 
@@ -74,14 +74,14 @@ Ein wichtiger Punkt fürs Vertrauen in die Antworten: Ein LLM greift **nicht** d
 
 ### Das Context Window – und Context Rot
 
-Das [Context Window](../glossar/README.md#context-window) ist das **Arbeitsgedächtnis** des Modells: alles, was es bei einer Anfrage gleichzeitig „sehen" kann, gemessen in Tokens. Es umfasst sowohl den Input (deine Anfrage plus mitgegebenen Kontext) als auch den Output. Passt nicht alles hinein, wird abgeschnitten:
+Das [Context Window](/glossar/README.md#context-window) ist das **Arbeitsgedächtnis** des Modells: alles, was es bei einer Anfrage gleichzeitig „sehen" kann, gemessen in Tokens. Es umfasst sowohl den Input (deine Anfrage plus mitgegebenen Kontext) als auch den Output. Passt nicht alles hinein, wird abgeschnitten:
 
 | Modell-Fenster | Input | Output | Passt? |
 |---|---|---|---|
 | 8.000 Tokens | 6.000 | 1.500 | Ja (7.500 < 8.000) |
 | 8.000 Tokens | 10.000 | 1.500 | Nein – 3.500 Tokens fallen raus |
 
-Wie groß das Fenster ist, hängt von **zwei Dingen** ab: was das Modell kann, und wie viel man bezahlt. Aktuelle Modelle reichen von rund 100.000 bis über eine Million Tokens. Aber: **Das Limit ist nicht das Ziel.** Denn es gibt [Context Rot](../glossar/README.md#context-rot) – die Leistung sinkt, je voller das Fenster wird, selbst bei inhaltlich einfachen Aufgaben, weil die Aufmerksamkeitsmechanismen bei wachsender Länge an Präzision verlieren. Mehr Kontext ist also nicht automatisch besser; gezielt ausgewählter Kontext schon. Genau hier setzt Block B an.
+Wie groß das Fenster ist, hängt von **zwei Dingen** ab: was das Modell kann, und wie viel man bezahlt. Aktuelle Modelle reichen von rund 100.000 bis über eine Million Tokens. Aber: **Das Limit ist nicht das Ziel.** Denn es gibt [Context Rot](/glossar/README.md#context-rot) – die Leistung sinkt, je voller das Fenster wird, selbst bei inhaltlich einfachen Aufgaben, weil die Aufmerksamkeitsmechanismen bei wachsender Länge an Präzision verlieren. Mehr Kontext ist also nicht automatisch besser; gezielt ausgewählter Kontext schon. Genau hier setzt Block B an.
 
 ### Was LLMs (noch) nicht gut können
 
@@ -90,9 +90,9 @@ Die Grenzen zu kennen ist die halbe Kompetenz. LLMs sind strukturell schwach bei
 - **Rechnen, Buchstabieren, Zählen** – sie können aber Code schreiben, der korrekt rechnet.
 - **Aktualität** – begrenzt durch den Wissensstichtag; Websuche geht nur über externe Tools.
 - **Räumlichem und zeitlichem Schlussfolgern** – „Every cat is smarter than an LLM" (Yann LeCun).
-- **Verlässlichkeit** – sie sind [nicht-deterministisch](../glossar/README.md#probabilistische-systeme) (derselbe Prompt liefert unterschiedliche Antworten) und haben **keine interne Verifikation**: Ein Mensch mit Fachwissen muss prüfen ([Expert in the Loop](#critical-expert-in-the-loop)).
-- **[Sycophancy](../glossar/README.md#sycophancy)** – die Tendenz, zuzustimmen statt zu widersprechen.
-- **[Halluzination / Konfabulation](../glossar/README.md#konfabulation)** – plausibel klingende, aber erfundene Fakten, Zahlen oder Quellen.
+- **Verlässlichkeit** – sie sind [nicht-deterministisch](/glossar/README.md#probabilistische-systeme) (derselbe Prompt liefert unterschiedliche Antworten) und haben **keine interne Verifikation**: Ein Mensch mit Fachwissen muss prüfen ([Expert in the Loop](#critical-expert-in-the-loop)).
+- **[Sycophancy](/glossar/README.md#sycophancy)** – die Tendenz, zuzustimmen statt zu widersprechen.
+- **[Halluzination / Konfabulation](/glossar/README.md#konfabulation)** – plausibel klingende, aber erfundene Fakten, Zahlen oder Quellen.
 - **Datenschutz** – Eingaben verlassen den eigenen Rechner. „Reasoning" heißt technisch übrigens nur: das Modell erzeugt zusätzliche „Thinking Tokens", bevor es antwortet.
 
 ### AI Slop und die Grenzen der KI-Erkennung
@@ -109,7 +109,7 @@ Lässt sich KI-Text zuverlässig **erkennen**? Aktuell **nein.** „Passive" Det
 
 ### Von Prompt Engineering zu Context Engineering
 
-[Prompt Engineering](../glossar/README.md#prompt-engineering) ist die Kunst, eine *einzelne Anfrage* gut zu formulieren – mit Techniken wie [Chain-of-Thought](../glossar/README.md#chain-of-thought) („denk Schritt für Schritt"), Rollen-Prompting oder [Few-Shot](../glossar/README.md#few-shot-prompting)-Beispielen. [Context Engineering](../glossar/README.md#context-engineering) geht einen Schritt weiter: Es kümmert sich systematisch um **alles, was das Modell mitbekommt** – Auswahl, Verdichtung und Strukturierung der Information.
+[Prompt Engineering](/glossar/README.md#prompt-engineering) ist die Kunst, eine *einzelne Anfrage* gut zu formulieren – mit Techniken wie [Chain-of-Thought](/glossar/README.md#chain-of-thought) („denk Schritt für Schritt"), Rollen-Prompting oder [Few-Shot](/glossar/README.md#few-shot-prompting)-Beispielen. [Context Engineering](/glossar/README.md#context-engineering) geht einen Schritt weiter: Es kümmert sich systematisch um **alles, was das Modell mitbekommt** – Auswahl, Verdichtung und Strukturierung der Information.
 
 | | Prompt Engineering | Context Engineering |
 |---|---|---|
@@ -161,7 +161,7 @@ Die drei Bausteine einfach hintereinander ergeben den fertigen Prompt – und da
 
 ### Hands-on: ein Wissensdokument zum EU AI Act
 
-In der Übung wenden wir die Methode selbst an. An einem Auszug aus dem [EU AI Act](../glossar/README.md#ai-act--ki-verordnung) (als bewusst neutralem Beispieltext – der *Inhalt* ist hier nicht das Lernziel, sondern die Methode):
+In der Übung wenden wir die Methode selbst an. An einem Auszug aus dem [EU AI Act](/glossar/README.md#ai-act--ki-verordnung) (als bewusst neutralem Beispieltext – der *Inhalt* ist hier nicht das Lernziel, sondern die Methode):
 
 1. Den großen Text mit vorgegebenen Prompts zu einem **kompakten Wissensdokument in Markdown** destillieren.
 2. Eine **neue Konversation** öffnen und den Assistenten mit diesem Wissensdokument ausstatten.
@@ -199,7 +199,7 @@ Und genau hier liegt die Brücke zum letzten Block: In den Daten taucht ein blin
 
 ### Bias ist der Normalzustand
 
-**Bias ist nicht die Ausnahme. Er ist der Normalzustand – man sieht ihn nur nicht.** [Bias](../glossar/README.md#bias) bezeichnet systematische Verzerrung in Daten, Modellen oder Entscheidungen. Die Frage ist nicht *ob* KI verzerrt, sondern *warum* – und wie man hinschaut.
+**Bias ist nicht die Ausnahme. Er ist der Normalzustand – man sieht ihn nur nicht.** [Bias](/glossar/README.md#bias) bezeichnet systematische Verzerrung in Daten, Modellen oder Entscheidungen. Die Frage ist nicht *ob* KI verzerrt, sondern *warum* – und wie man hinschaut.
 
 ### Drei KI-Typen – Bias steckt überall
 
@@ -247,21 +247,21 @@ Genau dieser blinde Fleck ist der Grund, warum es dieses Projekt gibt. Am Tag 2 
 
 ## Die wichtigsten Begriffe
 
-Alle Fachbegriffe sind im [Glossar](../glossar/README.md) erklärt (mit Kategorie-Filter und A–Z-Leiste), darunter:
-[LLM](../glossar/README.md#llm) ·
-[Token](../glossar/README.md#token) ·
-[Next Token Prediction](../glossar/README.md#next-token-prediction) ·
-[Embedding](../glossar/README.md#embedding) ·
-[Pre-Training](../glossar/README.md#pre-training) /
-[Post-Training](../glossar/README.md#post-training) ·
-[Context Window](../glossar/README.md#context-window) ·
-[Context Rot](../glossar/README.md#context-rot) ·
-[Prompt Engineering](../glossar/README.md#prompt-engineering) ·
-[Context Engineering](../glossar/README.md#context-engineering) ·
-[Halluzination / Konfabulation](../glossar/README.md#konfabulation) ·
-[Sycophancy](../glossar/README.md#sycophancy) ·
-[Bias](../glossar/README.md#bias) ·
-[KI-Agenten](../glossar/README.md#ai-agents--agentic-ai).
+Alle Fachbegriffe sind im [Glossar](/glossar/README.md) erklärt (mit Kategorie-Filter und A–Z-Leiste), darunter:
+[LLM](/glossar/README.md#llm) ·
+[Token](/glossar/README.md#token) ·
+[Next Token Prediction](/glossar/README.md#next-token-prediction) ·
+[Embedding](/glossar/README.md#embedding) ·
+[Pre-Training](/glossar/README.md#pre-training) /
+[Post-Training](/glossar/README.md#post-training) ·
+[Context Window](/glossar/README.md#context-window) ·
+[Context Rot](/glossar/README.md#context-rot) ·
+[Prompt Engineering](/glossar/README.md#prompt-engineering) ·
+[Context Engineering](/glossar/README.md#context-engineering) ·
+[Halluzination / Konfabulation](/glossar/README.md#konfabulation) ·
+[Sycophancy](/glossar/README.md#sycophancy) ·
+[Bias](/glossar/README.md#bias) ·
+[KI-Agenten](/glossar/README.md#ai-agents--agentic-ai).
 
 ## Kernpunkte
 
@@ -276,7 +276,7 @@ Alle Fachbegriffe sind im [Glossar](../glossar/README.md) erklärt (mit Kategori
 
 - **[Die Folien (Google Slides)](https://docs.google.com/presentation/d/1rqhqmSE1idC9cm-K09VHSzxY5cqTuux-1DvFjT5Xox8/preview)** – die vollständige Präsentation zum Workshop.
 - [Orientierungsleitfaden](https://digitalesozialearbeit.github.io/orientierungsleitfaden/) – ausführliche Beispiele mit vollständigen Prompting-Prozessen.
-- [Workshop Tag 2 (30.06.)](innovationsworkshop-2026-06-30.md) – Anwendung auf konkrete Arbeitsfelder und die rechtliche Seite.
+- [Workshop Tag 2 (30.06.)](/workshops/innovationsworkshop-2026-06-30.md) – Anwendung auf konkrete Arbeitsfelder und die rechtliche Seite.
 - **Gemeinsames Pad** – während des Workshops sammeln wir hier gemeinsam mit. Der Link wird hier eingetragen, sobald das Pad bereitsteht.
 
 ## Ergebnisse
