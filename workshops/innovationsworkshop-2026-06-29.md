@@ -10,8 +10,6 @@
 
 Tag 1 dreht sich um **Technik und Methode**: Wie funktioniert generative KI, wie macht man sie mit gutem Kontext zuverlässiger, und wo liegen die Grenzen – bis hin zum Bias. Die Anwendung auf konkrete Arbeitsfelder und die rechtliche Seite folgen an Tag 2 (30.06.) mit dem Research Institute. Der Workshop wird von Digital Humanities Craft geleitet (Christian Steiner, Christopher Pollin).
 
-> Ein Satz vorweg, der den Tag rahmt – von Andrej Karpathy (Dezember 2025): Es gibt eine *neue programmierbare Abstraktionsebene* aus Agenten, Prompts, Kontext, Memory und Tools, und man braucht ein realistisches Bild von Stärken **und** Schwächen „grundlegend stochastischer, fehlbarer" Systeme. Genau dieses Bild ist das Ziel von Tag 1.
-
 ## Was du mitbringst
 
 - Einen **Laptop**.
