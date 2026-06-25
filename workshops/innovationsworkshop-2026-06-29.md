@@ -8,7 +8,7 @@
 > [!TIP]
 > **Die Folien zum Mitlesen:** [Generative KI – Innovationsworkshop 1 (Google Slides)](https://docs.google.com/presentation/d/1rqhqmSE1idC9cm-K09VHSzxY5cqTuux-1DvFjT5Xox8/preview) · [als PDF herunterladen](https://digitalesozialearbeit.github.io/socialai-workshops/slides/innovationsworkshop-1-generative-ki-2026-06-29.pdf). Diese Nachlese folgt dem Aufbau der Präsentation Block für Block.
 
-Tag 1 dreht sich um **Technik und Methode**: Wie funktioniert generative KI, wie macht man sie mit gutem Kontext zuverlässiger, und wo liegen die Grenzen – bis hin zum Bias. Die Anwendung auf konkrete Arbeitsfelder und die rechtliche Seite folgen an Tag 2 (30.06.) mit dem Research Institute. Der Workshop wird von Digital Humanities Craft geleitet (Christian Steiner, Christopher Pollin).
+Tag 1 dreht sich um **Technik und Methode**: Wie funktioniert generative KI, wie macht man sie mit gutem Kontext zuverlässiger, und wo liegen die Grenzen – bis hin zum Bias. Die Anwendung auf konkrete Arbeitsfelder und die rechtliche Seite folgen an Tag 2 (30.06.) mit dem [Research Institute](https://researchinstitute.at). Der Workshop wird von [Digital Humanities Craft](https://dhcraft.org) geleitet (Christian Steiner, Christopher Pollin).
 
 ## Was du mitbringst
 
