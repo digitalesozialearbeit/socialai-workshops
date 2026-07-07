@@ -3,7 +3,7 @@
 > [!NOTE]
 > Nachlese zum ersten Innovationsworkshop des Projekts **SocialAI** am 29.06.2026 an der Universität Graz. Diese Seite erzählt die **Folieninhalte zum Nachlesen** – in Prosa, nicht als Folienabzug. Sie ist zum Querlesen gedacht: Fachbegriffe sind ins [Glossar](/glossar/README.md) verlinkt, dort stehen die sauberen Definitionen.
 >
-> **Status:** wird nach dem Workshop noch um die gemeinsamen Ergebnisse ergänzt.
+> **Status:** um die [Ergebnisse](#ergebnisse) aus dem Workshop ergänzt.
 
 > [!TIP]
 > **Die Folien zum Mitlesen:** [Generative KI – Innovationsworkshop 1 (Google Slides)](https://docs.google.com/presentation/d/1rqhqmSE1idC9cm-K09VHSzxY5cqTuux-1DvFjT5Xox8/preview) · [als PDF herunterladen](https://digitalesozialearbeit.github.io/socialai-workshops/slides/innovationsworkshop-1-generative-ki-2026-06-29.pdf). Diese Nachlese folgt dem Aufbau der Präsentation Block für Block.
@@ -275,15 +275,20 @@ Alle Fachbegriffe sind im [Glossar](/glossar/README.md) erklärt (mit Kategorie-
 - **[Die Folien (Google Slides)](https://docs.google.com/presentation/d/1rqhqmSE1idC9cm-K09VHSzxY5cqTuux-1DvFjT5Xox8/preview)** – die vollständige Präsentation zum Workshop.
 - [Orientierungsleitfaden](https://digitalesozialearbeit.github.io/orientierungsleitfaden/) – ausführliche Beispiele mit vollständigen Prompting-Prozessen.
 - [Workshop Tag 2 (30.06.)](/workshops/innovationsworkshop-2026-06-30.md) – Anwendung auf konkrete Arbeitsfelder und die rechtliche Seite.
-- **Gemeinsames Pad** – während des Workshops sammeln wir hier gemeinsam mit. Der Link wird hier eingetragen, sobald das Pad bereitsteht.
 
 ## Ergebnisse
 
 > [!NOTE]
-> Dieser Abschnitt wird nach dem Workshop ergänzt – zusammengefasst und ohne Zuordnung zu einzelnen Personen oder Organisationen.
+> Die Workshops wurden von der Universität Graz wissenschaftlich begleitet (Kurzfragebogen bei der Anmeldung, teilnehmende Beobachtung). Die Ergebnisse hier sind zusammengefasst und ohne Zuordnung zu einzelnen Personen oder Organisationen wiedergegeben.
 
-**Gesammelte Use Cases** – *wird nach dem Workshop ergänzt: die gemeinsam gesammelten Einsatzideen aus der Praxis.*
+### Wer dabei war
 
-**Wichtigste Erkenntnisse** – *wird nach dem Workshop ergänzt: die zentralen Punkte aus den Blöcken A–E.*
+14 Fach- und Führungskräfte der beiden Praxispartner nahmen an den Workshops teil, zehn davon in Leitungsfunktion, quer durch alle Altersgruppen (die größte Gruppe: 50+), zehn männlich und vier weiblich. Das Vorwissen war gemischt: Acht Personen nutzen KI beruflich mindestens wöchentlich, sechs nur sporadisch. Das Interesse war dagegen fast einhellig hoch (13 von 14 „eher stark" oder „sehr stark"), während KI im aktuellen Arbeitsalltag für die meisten noch keine große Rolle spielt. Zehn von 14 wollen KI künftig häufiger einsetzen. Als größte Herausforderungen wurden vorab genannt: Datenschutz und offene Rechtsfragen, unklare Einsatzszenarien, die Verlässlichkeit der Ergebnisse und Halbwissen im Umfeld.
 
-**Eure Fragen** – *wird nach dem Workshop ergänzt: Fragen aus dem Workshop mit kurzen Antworten.*
+### Gesammelte Use Cases
+
+In der Vorstellungsrunde zeigte sich ein breites Spektrum dessen, was heute schon ausprobiert wird: Texte verfassen und formulieren (von E-Mails über Briefe bis zu formalen Schreiben), Recherche und Wissenssuche (mit gemischter Bewertung der Verlässlichkeit), Bilderstellung und -bearbeitung, das Zusammenfassen großer Datenmengen, das Übersetzen komplizierter Inhalte in einfache Sprache und das Entschachteln verschachtelter Berichte, berufliche Ziel- und Planungsarbeit, pädagogische Methoden und kreative Einstiegsübungen für Teamsitzungen, Social Media, Musikerstellung, HTML-Code sowie das Sortieren von E-Mails und Erstellen von Listen. Daneben standen auch kritische Haltungen: unbefriedigende Textqualität, die Sorge, dass Texte mit erkennbarem KI-Stil weniger ernst genommen werden, und die Warnung vor [Deskilling](/glossar/README.md#deskilling) durch zu starke Abhängigkeit.
+
+### Was am meisten diskutiert wurde
+
+Am intensivsten diskutiert wurden das [Context Window](/glossar/README.md#context-window) und [Context Rot](/glossar/README.md#context-rot) – mit dem klaren Wunsch, den Tokenverbrauch im Alltag sichtbar zu haben –, die Trainingsdaten und die ethischen Schattenseiten des [Post-Trainings](/glossar/README.md#post-training) (prekäre Arbeitsbedingungen), die Marktmacht der KI-Konzerne, die technischen Grenzen der Modelle, Datenschutz und [AI Act](/glossar/README.md#ai-act--ki-verordnung) sowie der Umgang mit KI als Future Skill, der schon in Schulen und Hochschulen gelernt werden sollte. Auch der Energieverbrauch von KI-Systemen kam zur Sprache. Die Ergebnisse des zweiten Tages, inklusive der gemeinsam erarbeiteten Anwendungsfelder, stehen in der [Nachlese zu Tag 2](/workshops/innovationsworkshop-2026-06-30.md#ergebnisse-anwendungsfelder-aus-der-praxis).
