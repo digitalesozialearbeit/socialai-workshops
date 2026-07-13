@@ -1,7 +1,10 @@
 # Innovationsworkshop – Tag 2 (30.06.2026): Recht und Ethik
 
 > [!NOTE]
-> Nachlese zum zweiten Workshop-Tag des Projekts **SocialAI** am 30.06.2026 an der Universität Graz, geleitet von Dr. Heidi Scheichenbauer und Dr. Madeleine Müller ([Research Institute](https://researchinstitute.at)). Diese Seite gibt die Inhalte **in eigenen Worten** zum Nachlesen wieder; Fachbegriffe sind ins [Glossar](/glossar/README.md) verlinkt. Die Original-Folien des Research Institute sind nicht öffentlich verfügbar.
+> Nachlese zum zweiten Workshop-Tag des Projekts **SocialAI** am 30.06.2026 an der Universität Graz, geleitet von Dr. Heidi Scheichenbauer und Dr. Madeleine Müller ([Research Institute](https://researchinstitute.at)). Diese Seite gibt die Inhalte **in eigenen Worten** zum Nachlesen wieder; Fachbegriffe sind ins [Glossar](/glossar/README.md) verlinkt.
+
+> [!TIP]
+> **Die Folien zum Mitlesen:** [Generative KI aus rechtlicher und ethischer Perspektive – Innovationsworkshop 2 (PDF)](https://digitalesozialearbeit.github.io/socialai-workshops/slides/innovationsworkshop-2-recht-ethik-2026-06-30.pdf). Die Folien sind © [Research Institute](https://researchinstitute.at) und mit dessen ausdrücklicher Genehmigung hier veröffentlicht; sie stehen **nicht** unter der CC-BY-4.0-Lizenz dieser Website und dürfen ohne Zustimmung des Research Institute nicht weiterverwendet werden.
 
 > [!NOTE]
 > Diese Seite ersetzt keine Rechtsberatung. Im Zweifel gilt: die datenschutzverantwortliche Person deiner Organisation fragen.
