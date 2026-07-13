@@ -4,7 +4,7 @@
 > Nachlese zum zweiten Workshop-Tag des Projekts **SocialAI** am 30.06.2026 an der Universität Graz, geleitet von Dr. Heidi Scheichenbauer und Dr. Madeleine Müller ([Research Institute](https://researchinstitute.at)). Diese Seite gibt die Inhalte **in eigenen Worten** zum Nachlesen wieder; Fachbegriffe sind ins [Glossar](/glossar/README.md) verlinkt.
 
 > [!TIP]
-> **Die Folien zum Mitlesen:** [Generative KI aus rechtlicher und ethischer Perspektive – Innovationsworkshop 2 (PDF)](https://digitalesozialearbeit.github.io/socialai-workshops/slides/innovationsworkshop-2-recht-ethik-2026-06-30.pdf). Die Folien sind © [Research Institute](https://researchinstitute.at) und mit dessen ausdrücklicher Genehmigung hier veröffentlicht; sie stehen **nicht** unter der CC-BY-4.0-Lizenz dieser Website und dürfen ohne Zustimmung des Research Institute nicht weiterverwendet werden.
+> **Die Folien zum Mitlesen:** [Generative KI aus rechtlicher und ethischer Perspektive – Innovationsworkshop 2 (PDF)](https://digitalesozialearbeit.github.io/socialai-workshops/slides/innovationsworkshop-2-recht-ethik-2026-06-30.pdf). Die Folien sind © [Research Institute](https://researchinstitute.at) und mit dessen ausdrücklicher Genehmigung hier veröffentlicht.
 
 > [!NOTE]
 > Diese Seite ersetzt keine Rechtsberatung. Im Zweifel gilt: die datenschutzverantwortliche Person deiner Organisation fragen.
@@ -121,6 +121,7 @@ Generative KI ist für die [Chancengerechtigkeit](/glossar/README.md#chancengere
 
 ## Weiterführend
 
+- [Folien zum Workshop (PDF)](https://digitalesozialearbeit.github.io/socialai-workshops/slides/innovationsworkshop-2-recht-ethik-2026-06-30.pdf) – die Original-Präsentation des Research Institute (© RI).
 - [Workshop Tag 1 (29.06.)](/workshops/innovationsworkshop-2026-06-29.md) – wie generative KI funktioniert, Context Engineering, Bias.
 - [KI-Servicestelle der RTR](https://ki.rtr.at) – Pflichtenüberblick für Anbieter und Betreiber von KI-Systemen.
 - [Orientierungsleitfaden](https://digitalesozialearbeit.github.io/orientierungsleitfaden/) – die vier Anwendungsfelder mit vollständigen Prompting-Prozessen (Kapitel 4).
